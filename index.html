@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Message Card</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@400;700&family=Noto+Sans+JP:wght@300;400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="scene">
+        <div class="snow-container" id="snow-container"></div>
+
+        <div class="card-wrapper" id="card-wrapper">
+            <div class="card">
+                <div class="flap">
+                    <div class="card-front">
+                        <div class="tree-container">
+                            <div class="star-top">⭐</div>
+                            <div class="tree-layer top"></div>
+                            <div class="tree-layer middle"></div>
+                            <div class="tree-layer bottom"></div>
+                            <div class="tree-trunk"></div>
+                        </div>
+                        <div class="front-text">Merry Christmas</div>
+                    </div>
+                    <div class="card-inside-left">
+                        <div class="decorative-corner top-left"></div>
+                        <div class="decorative-corner bottom-right"></div>
+                        <div class="greeting-container">
+                            <p class="greeting-sub">May your days be</p>
+                            <p class="greeting-main">Merry &amp;</p>
+                            <p class="greeting-main">Bright</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-inside-right">
+                    <div class="message-content">
+                        <p>心温まる素敵なクリスマスを<br>お過ごしください。</p>
+                        <p>Wishing you clear skies<br>and happiness.</p>
+                        <div class="sender-name">From Kaori.K</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="instruction-text" id="instruction">Click to Open</div>
+
+        <!-- BGM: Replace 'my_song.mp3' with your own music file in the same folder -->
+        <audio id="bgm" src="my_song.mp3" loop></audio>
+
+        <!-- Control Panel -->
+        <div class="control-panel">
+            <button id="btn-snow" class="control-btn" title="雪のON/OFF">❄️</button>
+            <button id="btn-bgm" class="control-btn" title="BGMのON/OFF">🎵</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
